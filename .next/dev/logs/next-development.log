@@ -1,0 +1,147 @@
+[00:00:02.439] Server  LOG     
+[00:00:02.440] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:02.440] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:02.440] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:02.440] Server  LOG     
+[00:00:02.441] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:02.441] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:02.441] Server  LOG     
+[00:00:02.726] Server  LOG      ✓ Ready in 1825ms
+[00:00:16.720] Server  LOG      ○ Compiling / ...
+[00:02:37.392] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:37.392] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:02:37.777] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:38.184] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="hotel-book...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body className="font-sans ...">
+                            <div
+                              id="custom-cursor"
+                              className="custom-cursor"
+-                             style={{left:"506.003px",top:"360.934px"}}
+                            >
+                            ...
+                  ...
+
+[00:02:39.128] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="hotel-book...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body className="font-sans ...">
+                            <div
+                              id="custom-cursor"
+                              className="custom-cursor"
+-                             style={{left:"0px",top:"0px"}}
+                            >
+                            ...
+                  ...
+
+[00:02:39.922] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:39.922] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:39.922] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765823935590}
+[00:02:39.922] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:02:40.150] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:40.150] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:40.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765823935600}
+[00:02:57.650] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:03:54.220] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:04:52.769] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:04:53.925] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:05:09.961] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:05:15.053] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:05:34.076] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:05:34.076] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/guest color: rgb(120, 120, 120) color: inherit {"dp":"/guest","o":"http://localhost:3001/guest","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824109918}
+[00:06:28.633] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:06:43.969] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:07:05.996] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:07:07.388] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:07:32.266] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:09:01.750] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:09:08.508] Browser ERROR   uncaughtError: TypeError: e.target.matches is not a function
+[00:10:07.199] Server  LOG      ✓ Compiled in 306ms
+[00:10:07.978] Server  ERROR    ⨯ ReferenceError: CustomCursor is not defined
+[00:10:08.416] Server  ERROR    ⨯ ReferenceError: CustomCursor is not defined
+[00:10:08.712] Server  ERROR    ⨯ ReferenceError: CustomCursor is not defined
+[00:10:08.966] Server  ERROR    ⨯ ReferenceError: CustomCursor is not defined
+[00:10:09.186] Browser ERROR   uncaughtError: ReferenceError: CustomCursor is not defined
+[00:10:10.139] Browser ERROR   uncaughtError: ReferenceError: CustomCursor is not defined
+[00:10:10.383] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:10.384] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:10.565] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:10.579] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:11.012] Server  LOG      ✓ Compiled in 955ms
+[00:10:11.845] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:11.849] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:13.487] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:14.378] Browser WARN    Image with src "/modern-luxury-hotel-room-with-ocean-view.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:10:14.867] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:10:14.867] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/guest","route":"/guest"}
+[00:10:14.867] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/guest color: rgb(120, 120, 120) color: inherit {"dp":"/guest","o":"http://localhost:3001/guest","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824390723}
+[00:10:15.107] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:16.127] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:10:16.127] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:10:16.128] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824391883}
+[00:11:31.369] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/guest/2 color: rgb(120, 120, 120) color: inherit {"dp":"/guest/[id]","o":"http://localhost:3001/guest/2","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824467161}
+[00:13:45.985] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/guest color: rgb(120, 120, 120) color: inherit {"dp":"/guest","o":"http://localhost:3001/guest","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824601823}
+[00:13:48.381] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824604231}
+[00:14:03.937] Server  LOG      ○ Compiling /admin ...
+[00:14:14.288] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3001/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824629803}
+[00:14:24.757] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/inventory color: rgb(120, 120, 120) color: inherit {"dp":"/admin/inventory","o":"http://localhost:3001/admin/inventory","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824640615}
+[00:18:48.419] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3001/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824904173}
+[00:20:05.584] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765824981440}

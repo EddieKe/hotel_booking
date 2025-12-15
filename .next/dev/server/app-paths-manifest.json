@@ -1,0 +1,7 @@
+{
+  "/admin/inventory/page": "app/admin/inventory/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/guest/[id]/page": "app/guest/[id]/page.js",
+  "/guest/page": "app/guest/page.js",
+  "/page": "app/page.js"
+}
